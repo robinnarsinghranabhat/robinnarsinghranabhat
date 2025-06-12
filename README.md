@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @robinnarsinghranabhat
 - 👀 I’m interested in understanding computer science from the ground up.
-- 🌱 I’m currently learning about asynchronous programming and system design.
+- 🌱 I’m currently learning about asynchronous/parallel computing and system design.
 - 💞️ I’m looking to collaborate on anything interesting looking.
 - 📫 How to reach me : robinnarsingha123@gmail.com
 
