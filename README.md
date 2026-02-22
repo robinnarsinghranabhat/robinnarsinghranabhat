@@ -1,4 +1,8 @@
 - 👋 Hi, I’m @robinnarsinghranabhat
+
+- Recently, I am hooked into transcending into next level of software development (solo-ceo) by integrating AI tools in my workflow.
+  (I feel bad that it's a matter of who can afford tokens now.)
+
 - 👀 interested in understanding computer science from the ground up.
 - 🌱 currently learning about asynchronous/parallel computing and system design.
 - 💞️ looking to collaborate on efficient ML inference 
