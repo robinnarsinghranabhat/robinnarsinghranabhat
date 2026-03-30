@@ -1,6 +1,7 @@
 - 👋 Hi, I’m @robinnarsinghranabhat
 
 - Recently, I am hooked into transcending into next level of software development (solo-ceo) by integrating AI tools in my workflow.
+  My job has shifted from writing code to verifying outputs from AI, which is nice !!
   (I feel bad that it's a matter of who can afford tokens now.)
 
 - 👀 interested in understanding computer science from the ground up.
