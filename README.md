@@ -1,13 +1,8 @@
-- 👋 Hi, I’m @robinnarsinghranabhat
+Recently, I am hooked into transcending into next level of software development by integrating AI tools in my workflow.
 
-- Recently, I am hooked into transcending into next level of software development (solo-ceo) by integrating AI tools in my workflow.
-  My job has shifted from writing code to verifying outputs from AI, which is nice !!
-  (I feel bad that it's a matter of who can afford tokens now.)
+My job has shifted from writing code to verifying outputs from AI. (kindof feel bad that it's a matter of who can afford tokens now. need to wait little bit for tech to be cheaper and better )
 
-- 👀 interested in understanding computer science from the ground up.
-- 🌱 currently learning about asynchronous/parallel computing and system design.
-- 💞️ looking to collaborate on efficient ML inference 
-- 📫 How to reach me : robinnarsingha123@gmail.com
+interested in understanding stuffs from the ground up.
 
 <!---
 robinnarsinghranabhat/robinnarsinghranabhat is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
